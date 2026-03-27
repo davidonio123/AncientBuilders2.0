@@ -1,13 +1,16 @@
-AncientBuilders2.0 – FIRST LEGO League Robot Programs 🤖🏗️
-Questa repository contiene tutti i programmi sviluppati dal team AncientBuilders2.0 per la competizione FIRST LEGO League. Qui raccogliamo il codice utilizzato per controllare il robot, gestire le missioni e ottimizzare le prestazioni durante le gare.
+# 🤖 AncientBuilders2.0 – FIRST LEGO League
 
-Il progetto include:
+Benvenuti nella repository ufficiale del team **AncientBuilders2.0**!  
+Qui raccogliamo tutto il codice sviluppato per il nostro robot nella competizione FIRST LEGO League.
 
-Codice per il movimento e la navigazione del robot
-Soluzioni per le missioni della gara
-Test, prototipi e versioni migliorate dei programmi
-Documentazione e appunti utili allo sviluppo
+## 📂 Contenuto
+- Programmi per il controllo del robot  
+- Codice per le missioni di gara  
+- Test e versioni sperimentali  
+- Strategie e ottimizzazioni  
 
-Il nostro obiettivo è migliorare continuamente precisione, efficienza e strategia, collaborando come squadra e imparando attraverso la robotica e la programmazione.
+## 🎯 Obiettivo
+Migliorare continuamente precisione, affidabilità e prestazioni del robot, lavorando in squadra e imparando attraverso la robotica.
 
-🚀 Build the future, learn from the past!
+## 🚀 Team Spirit
+Costruiamo il futuro imparando dal passato!
